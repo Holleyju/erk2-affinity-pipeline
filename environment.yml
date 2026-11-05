@@ -5,6 +5,7 @@ dependencies:
   - python=3.11
   - pandas=3.0
   - numpy
+  - matplotlib=3.11
   - rdkit=2026.03
   - jupyter
   - pytest
