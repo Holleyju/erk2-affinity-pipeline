@@ -5,7 +5,10 @@ dependencies:
   - python=3.11
   - pandas=3.0
   - numpy
+  - scipy
+  - scikit-learn
   - matplotlib=3.11
   - rdkit=2026.03
+  - requests
   - jupyter
   - pytest
